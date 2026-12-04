@@ -14,41 +14,58 @@ h1{margin-top:0}h2{margin-top:32px}p,li{color:var(--muted)}a{color:var(--accent)
 <body><main>
 <p><a href="/">&larr; Side Work</a></p>
 <h1>Privacy Policy</h1>
-<p>Effective November 25, 2026. Side Work: Tips &amp; Budget ("Side Work", "we") is made by Alliance Digital Studios, Utah, USA. Contact: <a href="mailto:hello@hellosidework.com">hello@hellosidework.com</a>.</p>
+<p>Effective December 4, 2026. Side Work: Tips &amp; Budget ("Side Work", "we") is made by Alliance Digital Studios, Utah, USA. Contact: <a href="mailto:hello@hellosidework.com">hello@hellosidework.com</a>.</p>
 
 <h2>The short version</h2>
 <ul>
-<li>No account is required to use Side Work.</li>
-<li>Your shifts, tips, bills and budget stay on your phone, backed up to your own iCloud or Google Drive.</li>
+<li>You need an account. You sign in with Apple or Google.</li>
+<li>Your shifts, tips, bills and budget live on your phone, encrypted. An encrypted backup is kept on our server so you can get them back on a new phone.</li>
 <li>No ads. No tracking. We never sell your data.</li>
-<li>If you choose to link a bank or pay card, we read deposits only, read-only, and delete them when you unlink.</li>
+<li>Linking a bank or pay card is optional and read-only. Side Work can never move your money.</li>
 </ul>
 
-<h2>Information stored on your device</h2>
-<p>Shifts, sales, tips, tip-outs, hours, bills, budget settings and your work profile are stored in an encrypted database on your device. We do not receive this information. If you turn on backup, an encrypted copy is saved to your own iCloud Drive or Google Drive account.</p>
+<h2>Your account</h2>
+<p>You sign in with Apple or Google. We keep your email address and how you signed in. If you use Hide My Email with Apple, we only see Apple's relay address. We also keep a short log of account events, such as when a bank was linked or unlinked or when your backup key was made, to keep your account safe. The log holds no dollar amounts.</p>
+
+<h2>Information stored on your phone</h2>
+<p>Shifts, sales, tips, tip-outs, hours, schedule, bills, budget settings and your work profile are stored in an encrypted database on your phone. Its key is kept in your iPhone's Keychain. Receipts and schedule screenshots are read on your phone; the pictures are not uploaded.</p>
+
+<h2>Your backup</h2>
+<p>Backup is on when you sign in. Your shifts, tips, setup, budget and settings are encrypted on your phone and then uploaded to our server. The key that opens the backup is also kept on our server, encrypted and stored separately from the backup. That is why signing in is all you need on a new phone. It also means the backup is not end-to-end encrypted: in principle, our server holds what is needed to open it. We do not open backups, and access to the keys is restricted. You can turn backup off in Settings, which deletes your backup and its key from our server.</p>
 
 <h2>Optional bank linking (Plaid)</h2>
-<p>If you choose to link a bank or pay card, we use Plaid Inc. to connect. You sign in to your bank inside Plaid; we never see your bank username or password. With your permission we receive, for the accounts you select: transaction date, amount, pending status and the last four digits of the account. We discard merchant names and categories and keep deposits only, for up to 90 days, to match them to your shifts. Plaid's handling of your data is described in the <a href="https://plaid.com/legal/#end-user-privacy-policy">Plaid End User Privacy Policy</a>.</p>
-<p>When bank linking is on, we create an account for you identified by a passkey, store the Plaid access token encrypted on our servers, and never share it. Unlinking removes the connection at Plaid and deletes the synced deposits within 24 hours. If you don't open the app for 90 days, we remove the connection automatically.</p>
+<p>If you choose to link a bank or pay card, we use Plaid Inc. to connect. You sign in to your bank inside Plaid; we never see your bank username or password. For the accounts you select we receive: the account's type, last four digits and current balance, and each transaction's date, amount, pending status and the name of who was paid.</p>
+<ul>
+<li><strong>When you first link,</strong> setup reads up to 2 years of transactions to find your repeating bills and your usual income. These are sent to your phone and are not stored on our server.</li>
+<li><strong>After that,</strong> the app reads the last 90 days of transactions to notice when a bill has been paid. These are also sent to your phone and not stored on our server.</li>
+<li><strong>Balances</strong> are passed to your phone when the app asks and are not stored on our server.</li>
+<li><strong>On our server we keep deposits only</strong> (date, amount, pending status and last four digits; never merchant names or categories), for up to 90 days, to match them to your shifts.</li>
+</ul>
+<p>We store the Plaid access token encrypted on our server and never send it to your phone or share it. Unlinking removes the connection at Plaid and deletes the synced deposits. If you don't open the app for 90 days, we remove the connection automatically. Plaid's handling of your data is described in the <a href="https://plaid.com/legal/#end-user-privacy-policy">Plaid End User Privacy Policy</a>.</p>
 
 <h2>Diagnostics</h2>
-<p>If you opt in, we collect crash reports with dollar amounts, account numbers and notes removed. You can turn this off in Settings.</p>
+<p>Side Work does not collect analytics or crash reports. If that ever changes, we will ask you first and update this page.</p>
+
+<h2>Who we share with</h2>
+<p>We don't sell or rent your information, and we don't share it for advertising. We use service providers to run the app: Plaid (bank linking, only if you link), a cloud database and file host (your account, encrypted backup and bank link), and Apple or Google (sign-in). They may only use your information to provide their service to us. We may disclose information if the law requires it.</p>
 
 <h2>What we don't do</h2>
 <ul>
-<li>We don't sell or rent your information.</li>
 <li>We don't use advertising or tracking SDKs.</li>
 <li>We don't move money. Side Work cannot make payments or transfers.</li>
 </ul>
 
+<h2>Keeping and deleting</h2>
+<p>Data on your phone stays until you delete it. Synced deposits are kept for up to 90 days. Delete account (in Settings) deletes your account, your backup, its key and your bank link from our server, and erases Side Work's data on your phone. You can export your shifts from Settings at any time, free.</p>
+
 <h2>Your choices and rights</h2>
-<p>You can export all your data (CSV or PDF) or delete it from Settings at any time. To request access to or deletion of anything stored on our servers, email <a href="mailto:hello@hellosidework.com">hello@hellosidework.com</a>; we respond within 30 days. California and other state residents have rights to know, delete and opt out of sale; we do not sell personal information.</p>
+<p>To request access to or deletion of anything stored on our server, use Settings or email <a href="mailto:hello@hellosidework.com">hello@hellosidework.com</a>; we respond within 30 days. California and other state residents have rights to know, correct, delete and opt out of sale or sharing; we do not sell or share personal information.</p>
 
 <h2>Security</h2>
-<p>Data on your device is encrypted and protected by Face ID or your passcode. Server data is encrypted at rest and in transit, isolated per user, and access is logged. Report security issues to <a href="mailto:security@hellosidework.com">security@hellosidework.com</a>.</p>
+<p>Data on your phone is encrypted and can be protected by Face ID and a passcode. Server data is encrypted in transit and at rest and is isolated per user. No system is perfectly secure; if we learn of a breach affecting your information we will tell you. Report security issues to <a href="mailto:security@hellosidework.com">security@hellosidework.com</a>.</p>
 
 <h2>Children</h2>
-<p>Side Work is not intended for anyone under 17.</p>
+<p>Side Work is for adults. It is not intended for anyone under 18, and we do not knowingly collect information from children.</p>
 
 <h2>Changes</h2>
 <p>We'll post changes here and update the effective date. Material changes will be announced in the app.</p>
